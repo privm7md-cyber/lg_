@@ -1,0 +1,937 @@
+﻿<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      تواصل معنا | صيانة أجهزة LG في مصر – فيوتشر هوم | رقم صيانة LG
+    </title>
+    <meta
+      name="description"
+      content="تواصل الآن مع أفضل مركز صيانة أجهزة منزلية في مصر. خدمة سريعة، دعم فني، واتساب مباشر، وخريطة للوصول بسهولة. صيانة ثلاجات وغسالات وتكييفات وشاشات LG."
+    />
+    <meta
+      name="keywords"
+      content="تواصل معنا, صيانة LG, مركز صيانة أجهزة, صيانة ثلاجات, صيانة غسالات, رقم صيانة LG, فيوتشر هوم, صيانة أجهزة منزلية مصر"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800;900&family=Tajawal:wght@300;400;500;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="./css/navbar.css" />
+    <link rel="stylesheet" href="./css/contact.css" />
+  </head>
+
+  <body>
+    <!-- Success Modal -->
+    <div class="modal-overlay" id="successModal">
+      <div class="modal-box">
+        <div class="modal-icon"><i class="bi bi-check-lg"></i></div>
+        <h3>تم إرسال رسالتك بنجاح! ✅</h3>
+        <p>
+          شكرًا لتواصلك معنا! سيقوم فريقنا بالرد على رسالتك في أقرب وقت ممكن.
+          يمكنك أيضًا التواصل معنا مباشرة عبر الهاتف أو واتساب للتسريع.
+        </p>
+        <button class="modal-close" id="modalClose">تم، شكرًا لكم</button>
+      </div>
+    </div>
+
+    <!-- Navigation Overlay (mobile) -->
+    <div class="nav-overlay" id="navOverlay"></div>
+
+    <!-- start header -->
+    <header class="header">
+      <div class="container">
+        <a href="./index.html" class="logo">
+          <span class="span">LG</span>
+          <img src="./assets/images/logo.webp" alt="logo" />
+          <div class="logo-text">
+            <span class="word-1">صيانة</span>
+            <span class="word-2">معتمدة</span>
+          </div>
+        </a>
+        <nav class="navbar">
+          <ul>
+            <li><a href="./index.html">الرئيسية</a></li>
+            <li><a href="./services.html">خدماتنا</a></li>
+            <li><a href="./repair.html">طلب صيانة</a></li>
+            <li><a href="./contact.html">تواصل معنا</a></li>
+            <li><a href="./about.html">من نحن</a></li>
+          </ul>
+        </nav>
+        <div class="header-cta">
+          <div class="button-1">
+            <a href="tel:01103778304">اتصل الأن: 01103778304</a>
+          </div>
+          <a
+            href="https://wa.me/201103778304"
+            class="whatsapp-btn"
+            target="_blank"
+            title="واتساب"
+          >
+            <i class="bi bi-whatsapp"></i>
+          </a>
+        </div>
+        <button class="hamburger" id="hamburger" aria-label="القائمة">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- ═══════════════ HERO ═══════════════ -->
+    <section class="contact-hero">
+      <div class="glow glow-1"></div>
+      <div class="glow glow-2"></div>
+      <div class="container">
+        <div class="hero-inner">
+          <div class="hero-badge">
+            <div class="hero-badge-dot"></div>
+            نحن دائمًا في خدمتك
+          </div>
+          <h1>
+            📞 تواصل معنا <span class="hl">بسهولة</span> — نحن هنا لخدمتك في أي
+            وقت
+          </h1>
+          <p class="hero-desc">
+            لا تتردد في التواصل معنا في أي وقت. فريق الدعم الفني المتخصص في
+            صيانة أجهزة LG المنزلية متاح للرد على جميع استفساراتك وتلبية
+            احتياجاتك. خدمة عملاء سريعة واحترافية على مدار الأسبوع.
+          </p>
+          <div class="hero-btns">
+            <a href="tel:01103778304" class="btn btn-primary"
+              ><i class="bi bi-telephone"></i> اتصل بنا الآن</a
+            >
+            <a
+              href="https://wa.me/201103778304?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%84%D8%A8%20%D8%B5%D9%8A%D8%A7%D9%86%D8%A9"
+              class="btn btn-wa"
+              target="_blank"
+              ><i class="bi bi-whatsapp"></i> راسلنا عبر واتساب</a
+            >
+            <a href="#formSection" class="btn btn-outline-white"
+              ><i class="bi bi-envelope"></i> أرسل رسالة</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb-bar">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="./index.html"><i class="bi bi-house-door"></i> الرئيسية</a>
+          <span class="sep">/</span>
+          <span class="current">تواصل معنا</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══════════════ CONTACT CARDS ═══════════════ -->
+    <section class="cards-section">
+      <div class="container">
+        <div class="cards-grid">
+          <!-- Phone -->
+          <div class="contact-card reveal">
+            <div class="card-icon phone">
+              <i class="bi bi-telephone-fill"></i>
+            </div>
+            <h3>☎️ اتصل بنا</h3>
+            <p>
+              تواصل مباشرة مع فريق خدمة العملاء. نحن جاهزون للرد على مكالمتك.
+            </p>
+            <a href="tel:01103778304" class="card-link phone-link"
+              ><i class="bi bi-telephone-outbound"></i> 01103778304</a
+            >
+          </div>
+          <!-- WhatsApp -->
+          <div class="contact-card reveal">
+            <div class="card-icon whatsapp"><i class="bi bi-whatsapp"></i></div>
+            <h3>💬 واتساب</h3>
+            <p>
+              أرسل رسالة واتساب وسنرد عليك فورًا. الطريقة الأسرع للتواصل معنا.
+            </p>
+            <a
+              href="https://wa.me/201103778304?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%84%D8%A8%20%D8%B5%D9%8A%D8%A7%D9%86%D8%A9"
+              class="card-link wa-link"
+              target="_blank"
+              ><i class="bi bi-whatsapp"></i> ابدأ محادثة</a
+            >
+          </div>
+          <!-- Email -->
+          <div class="contact-card reveal">
+            <div class="card-icon email">
+              <i class="bi bi-envelope-fill"></i>
+            </div>
+            <h3>📧 البريد الإلكتروني</h3>
+            <p>أرسل لنا بريدًا إلكترونيًا وسنرد عليك خلال 24 ساعة كحد أقصى.</p>
+            <a href="mailto:info@futurehome-eg.com" class="card-link email-link"
+              ><i class="bi bi-envelope"></i> info@futurehome-eg.com</a
+            >
+          </div>
+          <!-- Location -->
+          <div class="contact-card reveal">
+            <div class="card-icon location">
+              <i class="bi bi-geo-alt-fill"></i>
+            </div>
+            <h3>📍 موقعنا</h3>
+            <p>القاهرة — مصر. نغطي جميع مناطق القاهرة الكبرى والمحافظات.</p>
+            <a href="#mapSection" class="card-link map-link"
+              ><i class="bi bi-map"></i> عرض الخريطة</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ MAP + FORM ═══════════════ -->
+    <section class="map-form-section" id="formSection">
+      <div class="container">
+        <div class="map-form-grid">
+          <!-- Map -->
+          <div class="map-wrap reveal" id="mapSection">
+            <div class="map-header">
+              <div class="map-header-icon"><i class="bi bi-geo-alt"></i></div>
+              <div>
+                <h3>🗺️ موقعنا على الخريطة</h3>
+                <p>يمكنك زيارتنا أو طلب خدمة منزلية</p>
+              </div>
+            </div>
+            <div class="map-iframe">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d221115.2390457493!2d31.09333695!3d30.04518745!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14583fa60b21beeb%3A0x79dfb296e8423bba!2sCairo%2C%20Cairo%20Governorate%2C%20Egypt!5e0!3m2!1sen!2seg!4v1700000000000!5m2!1sen!2seg"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+            <div class="map-footer">
+              <i class="bi bi-pin-map-fill"></i>
+              <span>القاهرة، مصر — نصلك أينما كنت في جميع المحافظات</span>
+            </div>
+          </div>
+
+          <!-- Form -->
+          <div class="form-card reveal">
+            <div class="form-card-top">
+              <h3><i class="bi bi-chat-dots"></i> أرسل لنا رسالة سريعة</h3>
+              <p>
+                فريقنا جاهز لمساعدتك فورًا. املأ النموذج وسنتواصل معك بأسرع وقت.
+              </p>
+            </div>
+            <div class="form-body">
+              <form id="contactForm" novalidate>
+                <div class="form-group" id="nameGroup">
+                  <label class="form-label"
+                    ><i class="bi bi-person"></i> الاسم
+                    <span class="req">*</span></label
+                  >
+                  <div class="input-wrap">
+                    <input
+                      type="text"
+                      class="form-input"
+                      id="cName"
+                      placeholder="اكتب اسمك بالكامل"
+                      required
+                    />
+                    <i class="bi bi-person ic"></i>
+                  </div>
+                  <div class="err-msg">
+                    <i class="bi bi-exclamation-circle"></i> يرجى إدخال الاسم
+                  </div>
+                </div>
+                <div class="form-group" id="phoneGroup">
+                  <label class="form-label"
+                    ><i class="bi bi-telephone"></i> رقم الهاتف
+                    <span class="req">*</span></label
+                  >
+                  <div class="input-wrap">
+                    <input
+                      type="tel"
+                      class="form-input"
+                      id="cPhone"
+                      placeholder="01xxxxxxxxx"
+                      required
+                      maxlength="11"
+                    />
+                    <i class="bi bi-telephone ic"></i>
+                  </div>
+                  <div class="err-msg">
+                    <i class="bi bi-exclamation-circle"></i> يرجى إدخال رقم هاتف
+                    صحيح
+                  </div>
+                </div>
+                <div class="form-group" id="msgGroup">
+                  <label class="form-label"
+                    ><i class="bi bi-chat-text"></i> رسالتك
+                    <span class="req">*</span></label
+                  >
+                  <div class="input-wrap ta">
+                    <textarea
+                      class="form-textarea"
+                      id="cMsg"
+                      placeholder="اكتب رسالتك أو استفسارك هنا..."
+                      required
+                    ></textarea>
+                    <i class="bi bi-chat-text ic"></i>
+                  </div>
+                  <div class="err-msg">
+                    <i class="bi bi-exclamation-circle"></i> يرجى كتابة رسالتك
+                  </div>
+                </div>
+                <button type="submit" class="submit-btn" id="submitBtn">
+                  <span class="btn-text"
+                    ><i class="bi bi-send"></i> إرسال الرسالة</span
+                  >
+                  <span class="spinner"></span>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ TRUST ═══════════════ -->
+    <section class="trust-section">
+      <div class="container">
+        <div class="trust-grid">
+          <div class="trust-item reveal">
+            <div class="trust-icon"><i class="bi bi-headset"></i></div>
+            <h4>⭐ خدمة عملاء 24/7</h4>
+            <p>
+              فريق خدمة العملاء متاح على مدار الساعة طوال أيام الأسبوع للرد على
+              جميع استفساراتك
+            </p>
+          </div>
+          <div class="trust-item reveal">
+            <div class="trust-icon"><i class="bi bi-lightning-charge"></i></div>
+            <h4>🚚 سرعة الاستجابة</h4>
+            <p>
+              نلتزم بالوصول إليك خلال 24 ساعة من طلبك مع التزام كامل بالمواعيد
+              المحددة
+            </p>
+          </div>
+          <div class="trust-item reveal">
+            <div class="trust-icon"><i class="bi bi-tools"></i></div>
+            <h4>🛠️ دعم فني متخصص</h4>
+            <p>
+              فنيون محترفون مدربون على أحدث تقنيات صيانة أجهزة LG المنزلية
+              بمختلف أنواعها
+            </p>
+          </div>
+          <div class="trust-item reveal">
+            <div class="trust-icon"><i class="bi bi-emoji-smile"></i></div>
+            <h4>😊 رضا العملاء</h4>
+            <p>
+              نسبة رضا عملائنا تتجاوز 95% — ثقة آلاف العملاء هي أكبر شهادة على
+              جودة خدماتنا
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ SEO TEXT ═══════════════ -->
+    <section class="seo-section">
+      <div class="container">
+        <div class="seo-inner reveal">
+          <h2>لماذا تختار <span>فيوتشر هوم</span> لصيانة أجهزتك المنزلية؟</h2>
+          <p>
+            فيوتشر هوم هو مركز صيانة متخصص في إصلاح وصيانة جميع أجهزة LG
+            المنزلية في مصر. نقدم خدمات صيانة ثلاجات LG وصيانة غسالات LG وصيانة
+            تكييفات LG وصيانة شاشات LG بأعلى معايير الجودة والاحترافية. فريقنا
+            المتخصص يمتلك خبرة تزيد عن 10 سنوات في مجال صيانة الأجهزة المنزلية.
+          </p>
+          <p>
+            نحن نوفر رقم صيانة LG واحد للتواصل المباشر مع فريقنا الفني. سواء كنت
+            تبحث عن مركز صيانة أجهزة موثوق أو تحتاج إلى خدمة صيانة عاجلة لأي
+            جهاز منزلي — فريقنا جاهز لمساعدتك فورًا بأسعار تنافسية وضمان شامل
+            على جميع أعمال الصيانة وقطع الغيار.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ CTA ═══════════════ -->
+    <section class="cta-strip">
+      <div class="container">
+        <h2>📞 لا تتردد — تواصل معنا الآن!</h2>
+        <p>
+          فريقنا المتخصص جاهز لإصلاح جميع أعطال أجهزتك المنزلية بأسرع وقت وأعلى
+          جودة
+        </p>
+        <div class="cta-btns">
+          <a href="tel:01103778304" class="btn btn-white"
+            ><i class="bi bi-telephone"></i> اتصل بنا: 01103778304</a
+          >
+          <a
+            href="https://wa.me/201103778304?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%84%D8%A8%20%D8%B5%D9%8A%D8%A7%D9%86%D8%A9"
+            class="btn btn-wa-border"
+            target="_blank"
+            ><i class="bi bi-whatsapp"></i> واتساب مباشر</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer" id="site-footer">
+      <!-- Decorative top wave -->
+      <div class="footer-wave">
+        <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+          <path
+            d="M0,60 C360,120 720,0 1080,60 C1260,90 1380,50 1440,60 L1440,120 L0,120 Z"
+            fill="#0d0d0d"
+          />
+        </svg>
+      </div>
+
+      <!-- Newsletter Section -->
+      <div class="footer-newsletter">
+        <div class="container">
+          <div class="newsletter-wrapper">
+            <div class="newsletter-text">
+              <i class="bi bi-envelope-paper"></i>
+              <div>
+                <h3>اشترك في النشرة البريدية</h3>
+                <p>
+                  احصل على أحدث العروض ونصائح الصيانة مباشرة في بريدك الإلكتروني
+                </p>
+              </div>
+            </div>
+            <form class="newsletter-form" id="newsletter-form">
+              <div class="newsletter-input-group">
+                <input
+                  type="email"
+                  id="newsletter-email"
+                  placeholder="أدخل بريدك الإلكتروني"
+                  required
+                  autocomplete="email"
+                  aria-label="البريد الإلكتروني"
+                />
+                <button type="submit" id="newsletter-btn">
+                  <span>اشترك الآن</span>
+                  <i class="bi bi-send"></i>
+                </button>
+              </div>
+              <div class="newsletter-message" id="newsletter-message"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Footer Content -->
+      <div class="footer-main">
+        <div class="container">
+          <div class="footer-grid">
+            <!-- Column 1: Company Info -->
+            <div
+              class="footer-col footer-about"
+              data-aos="fade-up"
+              data-aos-delay="100"
+            >
+              <div class="footer-logo">
+                <span class="footer-logo-lg">LG</span>
+                <div class="footer-logo-text">
+                  <span class="footer-brand">فيوتشر هوم</span>
+                  <span class="footer-slogan">لصيانة الأجهزة المنزلية</span>
+                </div>
+              </div>
+              <p class="footer-desc">
+                نحن مركز صيانة "فيوتشر هوم"، نقدم صيانة معتمدة من خلال مركزنا،
+                ونتميز بكوننا رائدين في صيانة أجهزة LG بقطع غيار أصلية 100%.
+              </p>
+              <div class="footer-trust-badges">
+                <div class="trust-badge">
+                  <i class="bi bi-shield-check"></i>
+                  <span>خدمة موثوقة</span>
+                </div>
+                <div class="trust-badge">
+                  <i class="bi bi-lightning-charge"></i>
+                  <span>دعم سريع</span>
+                </div>
+                <div class="trust-badge">
+                  <i class="bi bi-award"></i>
+                  <span>جودة مضمونة</span>
+                </div>
+              </div>
+              <p class="footer-tagline">نحن هنا لخدمتك في أي وقت</p>
+            </div>
+
+            <!-- Column 2: Quick Links -->
+            <div class="footer-col" data-aos="fade-up" data-aos-delay="200">
+              <h4 class="footer-col-title">
+                <i class="bi bi-link-45deg"></i>
+                روابط مهمة
+              </h4>
+              <nav aria-label="روابط سريعة">
+                <ul class="footer-links">
+                  <li>
+                    <a href="./index.html"
+                      ><i class="bi bi-chevron-left"></i>الرئيسية</a
+                    >
+                  </li>
+                  <li>
+                    <a href="./about.html"
+                      ><i class="bi bi-chevron-left"></i>من نحن</a
+                    >
+                  </li>
+                  <li>
+                    <a href="./privacy.html"
+                      ><i class="bi bi-chevron-left"></i>سياسة الخصوصية</a
+                    >
+                  </li>
+                  <li>
+                    <a href="./athics.html"
+                      ><i class="bi bi-chevron-left"></i>إخلاء المسؤولية</a
+                    >
+                  </li>
+                  <li>
+                    <a href="./contact.html"
+                      ><i class="bi bi-chevron-left"></i>تواصل معنا</a
+                    >
+                  </li>
+                  <li>
+                    <a href="./faq.html"
+                      ><i class="bi bi-chevron-left"></i>الأسئلة الشائعة</a
+                    >
+                  </li>
+                  <li>
+                    <a href="./repair.html"
+                      ><i class="bi bi-chevron-left"></i>طلب صيانة</a
+                    >
+                  </li>
+                </ul>
+              </nav>
+            </div>
+
+            <!-- Column 3: Services -->
+            <div class="footer-col" data-aos="fade-up" data-aos-delay="300">
+              <h4 class="footer-col-title">
+                <i class="bi bi-tools"></i>
+                خدماتنا
+              </h4>
+              <nav aria-label="خدماتنا">
+                <ul class="footer-links footer-services-links">
+                  <li>
+                    <a href="./services.html"
+                      ><i class="bi bi-chevron-left"></i>صيانة ثلاجات LG</a
+                    >
+                  </li>
+                  <li>
+                    <a href="./services.html"
+                      ><i class="bi bi-chevron-left"></i>صيانة غسالات LG</a
+                    >
+                  </li>
+                  <li>
+                    <a href="./services.html"
+                      ><i class="bi bi-chevron-left"></i>صيانة تكييفات LG</a
+                    >
+                  </li>
+                  <li>
+                    <a href="./services.html"
+                      ><i class="bi bi-chevron-left"></i>صيانة شاشات LG</a
+                    >
+                  </li>
+                  <li>
+                    <a href="./services.html"
+                      ><i class="bi bi-chevron-left"></i>مركز صيانة أجهزة LG</a
+                    >
+                  </li>
+                  <li>
+                    <a href="./services.html"
+                      ><i class="bi bi-chevron-left"></i>صيانة LG المعتمدة</a
+                    >
+                  </li>
+                </ul>
+              </nav>
+            </div>
+
+            <!-- Column 4: Contact Info -->
+            <div class="footer-col" data-aos="fade-up" data-aos-delay="400">
+              <h4 class="footer-col-title">
+                <i class="bi bi-headset"></i>
+                تواصل معنا
+              </h4>
+              <ul class="footer-contact-list">
+                <li>
+                  <a
+                    href="tel:01103778304"
+                    class="footer-contact-item"
+                    id="footer-call-btn"
+                  >
+                    <div class="contact-icon-box">
+                      <i class="bi bi-telephone-fill"></i>
+                    </div>
+                    <div>
+                      <span class="contact-label">اتصل بنا</span>
+                      <span class="contact-value" dir="ltr">01103778304</span>
+                    </div>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://wa.me/201103778304?text=مرحبًا، أريد الاستعلام عن خدمات الصيانة"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="footer-contact-item whatsapp-link"
+                    id="footer-whatsapp-btn"
+                  >
+                    <div class="contact-icon-box whatsapp-icon">
+                      <i class="bi bi-whatsapp"></i>
+                    </div>
+                    <div>
+                      <span class="contact-label">واتساب</span>
+                      <span class="contact-value">راسلنا الآن</span>
+                    </div>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="mailto:support@futurehome-lg.com"
+                    class="footer-contact-item"
+                    id="footer-email-btn"
+                  >
+                    <div class="contact-icon-box email-icon">
+                      <i class="bi bi-envelope-fill"></i>
+                    </div>
+                    <div>
+                      <span class="contact-label">البريد الإلكتروني</span>
+                      <span class="contact-value"
+                        >support@futurehome-lg.com</span
+                      >
+                    </div>
+                  </a>
+                </li>
+                <li>
+                  <div class="footer-contact-item">
+                    <div class="contact-icon-box address-icon">
+                      <i class="bi bi-geo-alt-fill"></i>
+                    </div>
+                    <div>
+                      <span class="contact-label">العنوان</span>
+                      <span class="contact-value">القاهرة - مصر</span>
+                    </div>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Social Media Bar -->
+      <div class="footer-social-bar">
+        <div class="container">
+          <div class="social-bar-content">
+            <p class="social-text">تابعنا على وسائل التواصل الاجتماعي</p>
+            <div class="footer-social-links">
+              <a
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-link facebook"
+                aria-label="فيسبوك"
+                id="footer-facebook"
+              >
+                <i class="bi bi-facebook"></i>
+              </a>
+              <a
+                href="https://wa.me/201103778304"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-link whatsapp"
+                aria-label="واتساب"
+                id="footer-social-whatsapp"
+              >
+                <i class="bi bi-whatsapp"></i>
+              </a>
+              <a
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-link instagram"
+                aria-label="إنستجرام"
+                id="footer-instagram"
+              >
+                <i class="bi bi-instagram"></i>
+              </a>
+              <a
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-link twitter"
+                aria-label="تويتر"
+                id="footer-twitter"
+              >
+                <i class="bi bi-twitter-x"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Decorative Divider -->
+      <div class="footer-divider">
+        <div class="container">
+          <div class="divider-line"></div>
+        </div>
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="footer-bottom">
+        <div class="container">
+          <div class="footer-bottom-content">
+            <p class="copyright">
+              © 2026 جميع الحقوق محفوظة – <strong>فيوتشر هوم</strong> لصيانة
+              الأجهزة المنزلية
+            </p>
+            <div class="footer-bottom-links">
+              <a href="./privacy.html">سياسة الخصوصية</a>
+              <span class="bottom-sep">|</span>
+              <a href="./athics.html">الشروط والأحكام</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating Buttons -->
+    <a
+      href="https://wa.me/201103778304?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%84%D8%A8%20%D8%B5%D9%8A%D8%A7%D9%86%D8%A9"
+      class="whatsapp-float"
+      target="_blank"
+      title="تواصل عبر واتساب"
+      ><i class="bi bi-whatsapp"></i
+    ></a>
+    <a href="tel:01103778304" class="call-float" title="اتصل الآن"
+      ><i class="bi bi-telephone-fill"></i
+    ></a>
+    <button class="back-to-top" id="backToTop" title="العودة للأعلى">
+      <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <!-- ═══════════════ JAVASCRIPT ═══════════════ -->
+    <script>
+      // ===== DOM =====
+      var header =
+        document.getElementById("siteHeader") ||
+        document.querySelector(".header");
+      var btt = document.getElementById("backToTop");
+      var form = document.getElementById("contactForm");
+      var submitBtn = document.getElementById("submitBtn");
+      var modal = document.getElementById("successModal");
+      var modalClose = document.getElementById("modalClose");
+
+      // ===== Header Scroll =====
+      window.addEventListener("scroll", function () {
+        if (header) header.classList.toggle("scrolled", window.scrollY > 50);
+        if (btt) btt.classList.toggle("visible", window.scrollY > 400);
+      });
+      if (btt)
+        btt.addEventListener("click", function () {
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+
+      // ===== Reveal =====
+      const revealEls = document.querySelectorAll(".reveal");
+      const revealObs = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((e, i) => {
+            if (e.isIntersecting) {
+              setTimeout(() => e.target.classList.add("visible"), i * 80);
+              revealObs.unobserve(e.target);
+            }
+          });
+        },
+        { threshold: 0.1, rootMargin: "0px 0px -30px 0px" },
+      );
+      revealEls.forEach((el) => revealObs.observe(el));
+
+      // ===== Ripple on Submit =====
+      submitBtn.addEventListener("click", function (e) {
+        if (this.classList.contains("loading")) return;
+        const ripple = document.createElement("span");
+        ripple.classList.add("ripple");
+        const rect = this.getBoundingClientRect();
+        const size = Math.max(rect.width, rect.height);
+        ripple.style.width = ripple.style.height = size + "px";
+        ripple.style.left = e.clientX - rect.left - size / 2 + "px";
+        ripple.style.top = e.clientY - rect.top - size / 2 + "px";
+        this.appendChild(ripple);
+        setTimeout(() => ripple.remove(), 600);
+      });
+
+      // ===== Validation =====
+      const fields = [
+        { id: "cName", group: "nameGroup", check: (v) => v.trim().length >= 2 },
+        {
+          id: "cPhone",
+          group: "phoneGroup",
+          check: (v) => /^01[0-9]{9}$/.test(v.trim()),
+        },
+        { id: "cMsg", group: "msgGroup", check: (v) => v.trim().length >= 3 },
+      ];
+
+      fields.forEach((f) => {
+        const inp = document.getElementById(f.id);
+        const grp = document.getElementById(f.group);
+        const validate = () => {
+          if (!inp.value || !inp.value.length) {
+            grp.classList.remove("success", "error");
+            return;
+          }
+          if (f.check(inp.value)) {
+            grp.classList.remove("error");
+            grp.classList.add("success");
+          } else {
+            grp.classList.remove("success");
+            grp.classList.add("error");
+          }
+        };
+        inp.addEventListener("blur", validate);
+        inp.addEventListener("input", validate);
+      });
+
+      // ===== Submit =====
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+        let valid = true;
+        fields.forEach((f) => {
+          const inp = document.getElementById(f.id);
+          const grp = document.getElementById(f.group);
+          if (!f.check(inp.value)) {
+            grp.classList.remove("success");
+            grp.classList.add("error");
+            valid = false;
+          } else {
+            grp.classList.remove("error");
+            grp.classList.add("success");
+          }
+        });
+        if (!valid) {
+          const first = document.querySelector(".form-group.error");
+          if (first)
+            first.scrollIntoView({ behavior: "smooth", block: "center" });
+          return;
+        }
+
+        submitBtn.classList.add("loading");
+
+        const name = document.getElementById("cName").value;
+        const phone = document.getElementById("cPhone").value;
+        const msg = document.getElementById("cMsg").value;
+
+        if (window.sendContactRequestToDatabase) {
+          window
+            .sendContactRequestToDatabase({ name, phone, msg })
+            .then((result) => {
+              submitBtn.classList.remove("loading");
+              if (result.success) {
+                window._lastContactData = {
+                  name,
+                  phone,
+                  msg,
+                  waLink: `https://wa.me/201103778304?text=${encodeURIComponent(`📩 رسالة من الموقع\n\n👤 الاسم: ${name}\n📞 الهاتف: ${phone}\n💬 الرسالة: ${msg}`)}`,
+                };
+
+                // Show modal
+                modal.classList.add("active");
+                document.body.style.overflow = "hidden";
+
+                // Reset
+                form.reset();
+                fields.forEach((f) =>
+                  document
+                    .getElementById(f.group)
+                    .classList.remove("success", "error"),
+                );
+              } else {
+                alert("حدث خطأ أثناء إرسال الرسالة، يرجى المحاولة مرة أخرى.");
+              }
+            });
+        } else {
+          submitBtn.classList.remove("loading");
+          alert("لم يتم تحميل قاعدة البيانات بعد، يرجى المحاولة بعد قليل.");
+        }
+      });
+
+      // ===== Modal Close =====
+      function closeModal() {
+        modal.classList.remove("active");
+        document.body.style.overflow = "";
+      }
+      modalClose.addEventListener("click", closeModal);
+      modal.addEventListener("click", function (e) {
+        if (e.target === this) closeModal();
+      });
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && modal.classList.contains("active"))
+          closeModal();
+      });
+
+      // ===== Smooth scroll for anchor links =====
+      document.querySelectorAll('a[href^="#"]').forEach((a) => {
+        a.addEventListener("click", function (e) {
+          const target = document.querySelector(this.getAttribute("href"));
+          if (target) {
+            e.preventDefault();
+            target.scrollIntoView({ behavior: "smooth", block: "start" });
+          }
+        });
+      });
+    </script>
+
+    <script type="module">
+      import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js";
+      import {
+        getFirestore,
+        collection,
+        addDoc,
+        serverTimestamp,
+      } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js";
+
+      const firebaseConfig = {
+        apiKey: "AIzaSyDcLaPT4ymWjqQ76lAeXaRFUrIHdcgR4X8",
+        authDomain: "contact-lg.firebaseapp.com",
+        projectId: "contact-lg",
+        storageBucket: "contact-lg.firebasestorage.app",
+        messagingSenderId: "1007440567921",
+        appId: "1:1007440567921:web:d19b812c5da5f87ecf45d0",
+      };
+
+      const app = initializeApp(firebaseConfig);
+      const db = getFirestore(app);
+
+      window.sendContactRequestToDatabase = async function (contactData) {
+        try {
+          console.log("🚀 جارٍ إرسال بيانات التواصل إلى Firebase...");
+          const docRef = await addDoc(collection(db, "repairRequests"), {
+            fullName: contactData.name,
+            phoneNumber: contactData.phone,
+            problemDescription: contactData.msg,
+            type: "quick",
+            brand: "lg",
+            createdAt: serverTimestamp(),
+            status: "pending",
+          });
+          console.log("✅ تم حفظ طلب التواصل بنجاح!");
+          return { success: true, id: docRef.id };
+        } catch (error) {
+          console.error("❌ خطأ في حفظ طلب التواصل:", error);
+          return { success: false, error: error.message };
+        }
+      };
+    </script>
+
+    <script src="./js/navbar-toggle.js"></script>
+  </body>
+</html>
